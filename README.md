@@ -1,7 +1,15 @@
 # 송무근 (Mugeun Song)
 
-청주대학교를 졸업하고 충북대학교 석사과정 진학을 앞두고 있습니다.
-데이터와 머신러닝으로 문제를 정의하고, 모델과 화면까지 직접 만들어 확인합니다. 결과를 내는 것만큼 그 결과가 정말 맞는지 다시 검증하는 일을 중요하게 생각합니다.
+데이터와 머신러닝으로 문제를 정의하고, 모델과 화면까지 직접 만들어 확인합니다.
+
+## Education
+
+- **충북대학교 대학원** 빅데이터학과 석사 (학과연계과정) · 2027.03 입학 예정
+- **청주대학교** 데이터사이언스학과 학사 · 2027.02 졸업 예정
+
+## Publications
+
+- **ICCC 2026** · Comparing Teacher Models for Knowledge Distillation-Based Lightweight Fall Detection (링크 추가 예정)
 
 ## Projects
 
@@ -20,11 +28,6 @@ ETF 전략의 포지션 크기를 4가지 시장 상태로 조절하는 리스�
 **[AIC Index · 생성형 AI 협업 역량 분석](https://github.com/mgsong009/aic-learning-analytics)** · [Demo](https://mgsong009.github.io/aic-learning-analytics/)
 학생이 ChatGPT와 함께 쓴 글에서 AI 활용 역량을 PI·UI·OI·AIC 점수로 보여주는 교육용 웹 서비스입니다. 충북 인공지능 아이디어 공모전 대상 아이디어를 시스템으로 발전시켰고, 기획·구현 골격·발표를 맡았습니다.
 `Vue 3` `FastAPI` `SBERT` `MySQL` `PostgreSQL`
-
-## Publications & Awards
-
-- **ICCC 2026** · Comparing Teacher Models for Knowledge Distillation-Based Lightweight Fall Detection (논문 링크 추가 예정)
-- **충북 인공지능 아이디어 공모전 대상** · AIC Index (한국교육과정평가원 제시 주제)
 
 ## Tech Stack
 
